@@ -34,7 +34,7 @@ My focus lies at the intersection of:
 
 
 
-The goal is to engineer scalable systems capable of collecting, processing, analyzing, and transforming data into intelligent business solutions.
+The goal is to engineer scalable systems capable of collecting, processing, analyzing and transforming data into intelligent business solutions.
 
 
 
@@ -78,7 +78,7 @@ Cloud Fundamentals
 
 
 
-↓
+
 
 
 
@@ -86,7 +86,7 @@ Cloud Architecture
 
 
 
-↓
+
 
 
 
@@ -94,7 +94,7 @@ Data Engineering
 
 
 
-↓
+
 
 
 
@@ -102,7 +102,7 @@ Business Intelligence
 
 
 
-↓
+
 
 
 
@@ -110,7 +110,7 @@ Machine Learning
 
 
 
-↓
+
 
 
 
@@ -118,7 +118,7 @@ Generative AI
 
 
 
-↓
+
 
 
 
